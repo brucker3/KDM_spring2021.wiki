@@ -6,6 +6,7 @@ b.Screenshot of the GitHub repository
 c.Screen shots of code and Data analysis tasks
 
 
+![](file:///Users/bayardrucker/Desktop/Screen%20Shot%202021-01-25%20at%202.42.23%20PM.png)
 
 d.ICP description what was the task you were performing. 
 the task performed for this ICP were three data analysis task 
