@@ -1,12 +1,12 @@
 a. What you learned in the ICP 
 For ICP 1 my main take aways were learning to work on google colab. This was my first time using it so it was a bit of a different development environment. I'm also not very familiar with python nplk so this was a good exercise at getting familiar with the tool kit and using in on a small data set. 
 
-b.Screenshot of the GitHub repository
+b. Screenshot of the GitHub repository
+c. Screen shots of code and Data analysis tasks
+f. Screen shots that show the successful execution of each required step of your code.
 
-c.Screen shots of code and Data analysis tasks
+screen shots can be found in the screen shots folder of the repo
 
-
-![](file:///Users/bayardrucker/Desktop/Screen%20Shot%202021-01-25%20at%202.42.23%20PM.png)
 
 d.ICP description what was the task you were performing. 
 the task performed for this ICP were three data analysis task 
@@ -16,9 +16,6 @@ the task performed for this ICP were three data analysis task
 
 e.Challenges that you faced.
 learning to use Colab was the biggest challenge. there seams to be a lot of built in support than I need to learn more about. 
-
-f.Screen shots that show the successful execution of each required step of your code.
-
 
 h.Video link.
 
