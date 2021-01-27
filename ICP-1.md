@@ -6,6 +6,8 @@ c. Screen shots of code and Data analysis tasks
 f. Screen shots that show the successful execution of each required step of your code.
 
 screen shots can be found in the screen shots folder of the repo
+https://github.com/brucker3/KDM_spring2021/tree/main/ICP/ICP%20screen%20shots%20/ICP%201%20
+
 
 
 d.ICP description what was the task you were performing. 
