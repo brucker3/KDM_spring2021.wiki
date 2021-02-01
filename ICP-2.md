@@ -8,6 +8,9 @@ c. Screen shots of code and Data analysis tasks
 
 f. Screen shots that show the successful execution of each required step of your code.
 
+https://github.com/brucker3/KDM_spring2021/tree/main/ICP/ICP%20screen%20shots%20/ICP2-shots
+
+
 
 
 d.ICP description what was the task you were performing. 
