@@ -24,6 +24,8 @@ The biggest challenges for this ICP was finding good resources for how to use th
 
 h.Video link.
 
+https://www.youtube.com/watch?v=JQsWnqm8BrQ&t=14s
+
 i. Any inside about the data or the ICP in general. 
 
 for many of the task I'm not sure what an optimal solution should look like. It would be nice to have some sort of example answer to compare my work to.
