@@ -39,6 +39,8 @@ https://github.com/philipperemy/Stanford-OpenIE-Python
 
 h.Video link.
 
+https://youtu.be/hXOz5IaCcnU
+
 
 
 i. Any inside about the data or the ICP in general.
