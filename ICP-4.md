@@ -10,11 +10,15 @@ c. Screenshots of code and Data analysis tasks
 
 f. Screenshots that show the successful execution of each required step of your code.
 
+https://github.com/brucker3/KDM_spring2021/tree/main/ICP/ICP-4/icp4-screenshots
+
 
 
 d.ICP description what was the task you were performing.
 
-the task I performed 
+for task and action 1 I took a count of the total data frame. and then filter on tenure >10 and toke the count again to compare. 
+for task and action 2 I filter to select for only the quantitative columns and then can sum them to see their totals. and compare them to the original. 
+for task and action 3 I took the mean of monthly charges and then filter to only have the top half of the mean. After that, I was able to compare the new means to the original ones. 
 
 
 e.Challenges that you faced.
