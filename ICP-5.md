@@ -1,25 +1,20 @@
-a. What you learned in the ICP
+a. Description of the ICP
 
-this ICP I learned how to set up Spark in colab. I also learned a lot about using the built-in functions of the spark data frame to perform the transformation and actions.
+This ICP was about using spark to run TF-IDF on a small data set of 5 unique examples. TF-IDF stands for term frequency-inverse document frequency, it is a numerical value that is assigned to words of a documented that show how important the word is. the main focus of this ICP was to run TF-IDF against different types of input sets like the raw text or a lemmatization and ngram version of it and see if there are any major differences.
 
-b. Screenshot of the GitHub repository
+b. Objectives
 
-c. Screenshots of code and Data analysis tasks
+problem 1 was to Find out the top 10  TF-IDF words for the chose input text. then to repeat this task for both a lemmatized input and the n-gram input. 
+problem 2 was to use the original input to create a word to vec for words that are highly similar. Then try repeating that task but without using NPL. As well as creating a word to vec with lemmatized and n-gram. 
+ 
+c. Design/ implementation (include screenshots with explanations)
 
-f. Screenshots that show the successful execution of each required step of your code.
 
-https://github.com/brucker3/KDM_spring2021/tree/main/ICP/ICP-4/icp4-screenshots
+d. video link 
 
-d.ICP description what was the task you were performing.
+e. Conclusion 
+the most interesting thing I learned from this ICP was the TF-IDF while this was a challenging piece of code to implement and I'm not totally sure I did it correctly I still found it very interesting with a lot of potential practical application. 
 
-for task and action 1 I took a count of the total data frame. and then filter on tenure >10 and toke the count again to compare. for task and action 2 I filter to select for only the quantitative columns and then can sum them to see their totals. and compare them to the original. for task and action 3 I took the mean of monthly charges and then filter to only have the top half of the mean. After that, I was able to compare the new means to the original ones.
+During this ICP one of the biggest challenges I face was knowing if my outputs were correct or not. I would often get the output I thought was correct only to go back later and notices that they were not. I think this challenge basically comes down to the fact I'm still learning what good output for the NPL process looks like. 
 
-e.Challenges that you faced.
 
-I found the most challenging aspect of this ICP to be working with the spark data frame. I was not familiar with working with this data structure. but I was able to find a lot of documentation on it.
-
-h.Video link.
-
-i. Any inside about the data or the ICP in general.
-
-none for this icp
