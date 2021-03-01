@@ -49,6 +49,8 @@ ouput from n gram word 2 vec
 
 
 d. video link 
+https://www.youtube.com/watch?v=8tcmoZOVuVs&t=4s
+
 
 e. Conclusion 
 the most interesting thing I learned from this ICP was the TF-IDF while this was a challenging piece of code to implement and I'm not totally sure I did it correctly I still found it very interesting with a lot of potential practical application. 
