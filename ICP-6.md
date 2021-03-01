@@ -6,8 +6,7 @@ This ICP was about using spark to run TF-IDF on a small data set of 5 unique exa
 
 b. Objectives
 
-problem 1 was to Find out the top 10  TF-IDF words for the chose input text. then to repeat this task for both a lemmatized input and the n-gram input. 
-problem 2 was to use the original input to create a word to vec for words that are highly similar. Then try repeating that task but without using NPL. As well as creating a word to vec with lemmatized and n-gram. 
+use the input data set and the LDA model to run multiple simulations with different hyperparameters.
  
 
 d. video link 
@@ -22,9 +21,126 @@ During this ICP one of the biggest challenges I face was knowing if my outputs w
 
 
 c. Design/ implementation (include screenshots with explanations)
-screen shot of imported files for problem set up 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-5/screenshots/Screen%20Shot%202021-02-22%20at%206.25.07%20PM.png)
+This first set of screenshots is the initial setup followed by the first run that is the same as the in-class example. I decide to keep this run because I'm model built very differently than the in-class example witch I found interesting 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.43.41%20PM.png)
 
-This is a screenshot of Colab set up with package imports and setting up Spark to run in Colab as well as creating the spark session. 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-5/screenshots/Screen%20Shot%202021-02-22%20at%206.25.14%20PM.png)
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.43.41%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.43.47%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.43.54%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.43.59%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.44.07%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.44.14%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.44.19%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.44.35%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.44.43%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.45.03%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%203.45.11%20PM.png)
+
+end of batch 1. every other simulation will be in groups of 3 or 4 screenshots. 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.36.13%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.36.22%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.36.34%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.36.59%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.38.39%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.38.49%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.38.57%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.39.14%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.40.49%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.41.13%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.41.20%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.41.43%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.42.56%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.43.09%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.43.22%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.43.42%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.46.17%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.46.29%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.46.46%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.48.32%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.48.42%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.48.50%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.49.07%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.51.40%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.51.52%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.52.13%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.54.34%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.54.47%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.55.08%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.56.40%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.56.58%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%204.57.21%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.00.39%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.00.55%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.01.09%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.03.28%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.03.41%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.03.54%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.05.31%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.05.37%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.05.53%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.07.57%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.08.19%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.08.40%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.11.04%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.11.12%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.11.17%20PM.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-6/ICP6%20screen%20shots/Screen%20Shot%202021-03-01%20at%205.11.34%20PM.png)
+
 
