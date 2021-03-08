@@ -47,11 +47,11 @@ showing gender break down and description and properties of mary
 
 list of classes and subclasses
 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot9.png)
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot6.png)
 
 this shot shows the full name predicate 
 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot6.png)
+
 
 
 
