@@ -11,6 +11,8 @@ the objective for this ICP was to build an ontology using Protege by following t
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
+https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot1.png
+https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot2.png
 
 
 d. video link
