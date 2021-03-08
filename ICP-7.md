@@ -29,22 +29,28 @@ the objective for this ICP was to build an ontology using Protege by following t
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
 
-using SQL to search for the female mary 
+using SPARQL query to search for the female mary 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot1.png)
 
 visual representation of the ontology 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot2.png)
 
 showing person Mary and well as tags and domain and range 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot3.png)
 
 showing gender break down and description and properties of mary 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot5.png)
 
-list of classes and sub classes
+list of classes and subclasses
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot9.png)
 
 this shot shows the full name predicate 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot6.png)
 
 
