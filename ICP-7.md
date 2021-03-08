@@ -35,6 +35,7 @@ using SQL to search for the female mary
 visual representation of the ontology 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot2.png)
 
+showing person Mary and well as tags and domain and range 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot3.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot5.png)
