@@ -38,11 +38,15 @@ visual representation of the ontology
 showing person Mary and well as tags and domain and range 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot3.png)
 
+showing gender break down and description and properties of mary 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot5.png)
 
+list of classes and sub classes
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot9.png)
 
+this shot shows the full name predicate 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot6.png)
+
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot7.png)
 
