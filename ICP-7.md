@@ -30,7 +30,7 @@ c. Design/ implementation (include screenshots with explanations) screenshot of 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot9.png)
 
 
-
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot6.png)
 
 d. video link
 
