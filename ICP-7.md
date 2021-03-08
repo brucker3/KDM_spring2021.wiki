@@ -5,6 +5,23 @@ This ICP was a lot different than the other. we used Protege to build an ontolog
 note*
 visual does not look the same as the example from the PP I think that because of the newer web version. 
 
+entities:
+Gender 
+Person 
+Ethnicity
+
+predicates:
+hasGender 
+hasChild 
+hasParents
+fullName
+
+triplets:
+mary -> hasGender -> Felmae 
+mary -> fullName -> mary jones
+
+
+
 b. Objectives
 
 the objective for this ICP was to build an ontology using Protege by following the instructions given in the PowerPoint.  The PowerPoint had use build three main classes  Person Gender and Ethnicity. As well as subclasses. we also created rules and added object properties. as well as defining the domain and range for multiple properties. 
@@ -12,9 +29,10 @@ the objective for this ICP was to build an ontology using Protege by following t
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
 
-
+using SQL to search for the female mary 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot1.png)
 
+visual representation of the ontology 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot2.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/Screen-shot3.png)
