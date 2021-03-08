@@ -54,6 +54,7 @@ this shot shows the full name predicate
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot6.png)
 
 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot7.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-7/screen%20shotsICP-7/screen-shot8.png)
