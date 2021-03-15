@@ -1,38 +1,55 @@
 a. Description of the ICP
 
-This ICP was a lot different than the other. we used Protege to build an ontology. the three main classes were Person Gender and Ethnicity. then for Gender and Person, more subclasses were added. From there, more relationships were added and we could then use the given web tool to visualize our ontology note* visual does not look the same as the example from the PP I think that because of the newer web version.
-
-entities: Gender Person Ethnicity
-
-predicates: hasGender hasChild hasParents fullName
-
-triplets: mary -> hasGender -> Felmae mary -> fullName -> mary jones
+This ICP I combined the work on multiple previous ICP. first, I took 3 separate text sources from the web. and then ran triple extraction on the text. Once that was completed the output was downloaded and  I used protege like it the previous ICP to build three separate ontologies.  
 
 b. Objectives
 
-the objective for this ICP was to build an ontology using Protege by following the instructions given in the PowerPoint. The PowerPoint had use build three main classes Person Gender and Ethnicity. As well as subclasses. we also created rules and added object properties. as well as defining the domain and range for multiple properties.
+the objective for this ICP was perform triple extract on three separate sources. and then build three ontologies with the outputs.
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
+importe of needed libraries into colab for triple extraction 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot1.png)
+
+enviroment set up 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot2.png)
 
+set up core NLP client
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot3.png)
+
+import and set up text files 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot4.png)
 
+running triples extraction aganist all three inputs 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot5.png)
+
+writing triple extraction output to the text file so it can be downloaded 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot6.png)
 
+input and output files
+
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot7.png)
+
+got an interesting error when trying to add a duplicate to my first ontology 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot8.png)
 
+first ontology 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot9.png)
 
+second ontology 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot10.png)
+
+therid ontology 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot11.png)
 
