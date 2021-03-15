@@ -46,13 +46,22 @@ first ontology
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot10.png)
 
+adding predicate also I removed the predicate class from the previous screenshot 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot16.png)
+
 second ontology 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot11.png)
 
+adding predicate also I removed the predicate class from the previous screenshot 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot17.png)
+
 third ontology 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot12.png)
+
+adding predicate also I removed the predicate class from the previous screenshot 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot18.png)
 
 first ontology visualization 
 
