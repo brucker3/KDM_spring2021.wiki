@@ -8,57 +8,62 @@ the objective for this ICP was perform triple extract on three separate sources.
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
-importe of needed libraries into colab for triple extraction 
+import of needed libraries into Colab for triple extraction 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot1.png)
 
-enviroment set up 
+environment set up 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot2.png)
 
 set up core NLP client
 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot3.png)
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot4.png)
 
 import and set up text files 
 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot4.png)
-
-running triples extraction aganist all three inputs 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot5.png)
 
-writing triple extraction output to the text file so it can be downloaded 
+running triples extraction against all three inputs 
+
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot6.png)
 
 input and output files
 
-
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot7.png)
 
-got an interesting error when trying to add a duplicate to my first ontology 
-
+writing triple extraction output to the text file so it can be downloaded 
+ 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot8.png)
 
-first ontology 
+got an interesting error when trying to add a duplicate to my first ontology
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot9.png)
 
-second ontology 
+first ontology  
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot10.png)
 
-therid ontology 
+second ontology 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot11.png)
 
+theird ontology 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot12.png)
+
+first ontology visualization 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot13.png)
 
+second ontology visualization 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot14.png)
 
+third ontology visualization 
+ 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot15.png)
 
 
