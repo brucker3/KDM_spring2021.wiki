@@ -4,7 +4,7 @@ This ICP I combined the work on multiple previous ICP. first, I took 3 separate 
 
 b. Objectives
 
-the objective for this ICP was perform triple extract on three separate sources. and then build three ontologies with the outputs.
+the objective for this ICP was to perform triple extract on three separate sources. and then build three ontologies with the outputs.
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
@@ -30,11 +30,11 @@ running triples extraction against all three inputs
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot6.png)
 
-input and output files
+writing triple extraction output to the text file so it can be downloaded 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot7.png)
 
-writing triple extraction output to the text file so it can be downloaded 
+file hierarchy in Colab
  
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot8.png)
 
@@ -50,7 +50,7 @@ second ontology
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot11.png)
 
-theird ontology 
+third ontology 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot12.png)
 
@@ -66,12 +66,8 @@ third ontology visualization
  
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-8/screenshot-ICP8/ScreenShot15.png)
 
-
-
-
 d. video link
 
 e. Conclusion
 
-This was my first time using protege or building an ontology so it was pretty cool and very interesting to see all the relationships visualized even on a small scare. for a free web tool, I thought protege worked pretty well and had robust documentation. I'm not very familiar with XML so this was also good for me to get better at reading and understand XML.
-
+This was a very interesting ICP it was nice to combine work we had done in the previous ICPs in a new way. Also having another chance to build an ontology was pretty interesting. However, I do wish protege had simpler documentation. 
