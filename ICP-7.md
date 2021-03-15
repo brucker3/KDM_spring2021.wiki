@@ -59,6 +59,9 @@ This shot shows the hasGender predicate and the domain and range that go with it
 
 d. video link
 
+https://www.youtube.com/watch?v=Bm4-wA2gh6o&t=3s
+
+
 e. Conclusion 
 
 This was my first time using protege or building an ontology so it was pretty cool and very interesting to see all the relationships visualized even on a small scare. for a free web tool, I thought protege worked pretty well and had robust documentation. I'm not very familiar with XML so this was also good for me to get better at reading and understand XML. 
