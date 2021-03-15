@@ -68,6 +68,8 @@ third ontology visualization
 
 d. video link
 
+https://www.youtube.com/watch?v=sNZwllTdDE4
+
 e. Conclusion
 
 This was a very interesting ICP it was nice to combine work we had done in the previous ICPs in a new way. Also having another chance to build an ontology was pretty interesting. However, I do wish protege had simpler documentation. 
