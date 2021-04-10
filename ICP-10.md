@@ -26,6 +26,12 @@ c. Design/ implementation (include screenshots with explanations) screenshot of 
 
 change the train/test ratio and compare your findings with original 
 
+changing the model train test ratio to 50/50 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot15.png)
+
+results these changes did affect the model output. the test accuracy went down. and the output array changed as well 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot16.png)
+
 Change the number of layers in the model by adding a layer and dropping a layer
 
 Change the dropout ratio in the model and compare results with 
