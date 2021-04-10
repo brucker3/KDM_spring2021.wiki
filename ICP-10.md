@@ -34,6 +34,16 @@ results these changes did affect the model output. the test accuracy went down. 
 
 Change the number of layers in the model by adding a layer and dropping a layer
 
+added a layer 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot17.png)
+
+rebuilt model and some results. accuracy is less than the original 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot18.png)
+
+reuslts from model with added layer 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot19.png)
+
+
 Change the dropout ratio in the model and compare results with 
 
 
