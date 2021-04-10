@@ -44,6 +44,17 @@ rebuilt model and some results. accuracy is less than the original
 reuslts from model with added layer 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot19.png)
 
+removing a layer from the model 
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot20.png)
+
+rebuild the model and model accuracy is the same as the original model 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot21.png)
+
+output array 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot22.png)
+
+
 
 Change the dropout ratio in the model and compare results with 
 
