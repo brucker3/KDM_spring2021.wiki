@@ -52,11 +52,22 @@ rebuild the model and model accuracy is the same as the original model
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot21.png)
 
 output array 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot22.png)
 
 
 
+
 Change the dropout ratio in the model and compare results with 
+
+changing the drop out rate 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot23.png)
+
+rebuild model and accuracy is the same as the original 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot24.png)
+
+ouput array 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot25.png)
 
 
 Reduce the sampling of negative and neutral tweets and train the model again
