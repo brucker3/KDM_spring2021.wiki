@@ -2,12 +2,39 @@ a. Description of the ICP
 
 For this ICP we needed to use the notebook from class to set up the model and then from there change multiple hyperparameters to see how it affects the model and compare the results. 
 
+note* because of the number of screenshots for this ICP part c will be listed last for ease of reading. 
+
 
 b. Objectives
 
-modify hyperparameters of model 
+change the train/test ratio and compare your findings with original 
+Change the number of layers in the model by adding a layer and dropping a layer
+Change the dropout ratio in the model and compare results with 
+Reduce the sampling of negative and neutral tweets and train the model again
+Change the batch size and report the difference in model performance if any. 
+
+
+d. video link
+
+
+
+e. Conclusion
+
+
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
+
+change the train/test ratio and compare your findings with original 
+
+Change the number of layers in the model by adding a layer and dropping a layer
+
+Change the dropout ratio in the model and compare results with 
+
+
+Reduce the sampling of negative and neutral tweets and train the model again
+
+Change the batch size and report the difference in model performance if any.  
+
 
 
 screen shots of initial set up 
@@ -42,12 +69,3 @@ screen shots of initial set up
 
 
 
-
-
-
-
-d. video link
-
-
-
-e. Conclusion
