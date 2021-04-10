@@ -66,7 +66,8 @@ changing the drop out rate
 rebuild model and accuracy is the same as the original 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot25.png)
 
-ouput array 
+output array 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot24.png)
 
 
@@ -74,6 +75,11 @@ Reduce the sampling of negative and neutral tweets and train the model again
 
 Change the batch size and report the difference in model performance if any.  
 
+changin batch size moving it to 100 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot26.png)
+
+resutls 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot27.png)
 
 
 screen shots of initial set up 
