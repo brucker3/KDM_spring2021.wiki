@@ -75,22 +75,22 @@ Reduce the sampling of negative and neutral tweets and train the model again
 
 change the negative and neutral rate 
 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot28.png)
-
-graphs after chaing rates 
-
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot29.png)
+
+graphs after changing  rates 
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot28.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot30.png)
 
 
-results from re building model this model accuracy is better than the original 
+results from rebuilding model this model accuracy is better than the original 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot31.png)
 
-ouput array from model 
+output array from model 
 
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ ScreenShot32.png)
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot32.png)
 
 
 
