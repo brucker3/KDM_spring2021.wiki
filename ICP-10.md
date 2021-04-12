@@ -24,6 +24,12 @@ This was a pretty interesting ICP. after the initial setup and running of the mo
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
+
+table of results from running from changing the hyperparameters.
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot33.png)
+
+
 change the train/test ratio and compare your findings with original 
 
 changing the model train test ratio to 50/50 
@@ -104,7 +110,10 @@ resutls
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot27.png)
 
 
+
 screen shots of initial set up 
+
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot1.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot2.png)
