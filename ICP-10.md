@@ -16,11 +16,11 @@ Change the batch size and report the difference in model performance if any.
 
 d. video link
 
-
+https://www.youtube.com/watch?v=aKha8Q8BYB4
 
 e. Conclusion
 
-
+This was a pretty interesting ICP. after the initial setup and running of the model in the original form. I started modifying certain hyperparameters that had a greater effect than others. For example, changing the batch size or the drop rate did not have that great an effect. But changing the sampling of negative and neutral tweets had a pretty large effect. I was also surprised that adding or dropping a layer did not have that great of an effect on accuracy. I also suspected that it would affect the runtime but it did not.  
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
