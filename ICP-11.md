@@ -9,7 +9,9 @@ b. Objectives
 re-run the CNN model with a new image data set and report back on 
 1 accuracy of the model
 2 Describe the Data set
-3 Hyper parameters that you have used 
+This is a dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a test set of 10,000 images. This dataset can be used as a drop-in replacement for MNIST. The class labels are
+
+3 Hyperparameters that you have used 
 4 Any other observation that you have made
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
@@ -17,6 +19,13 @@ c. Design/ implementation (include screenshots with explanations) screenshot of 
 
 importing libraries and uploading a new data set from tensor flow for the CNN model. 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot1.png)
+
+screenshots from the original build I kept all the  Hyperparameters for this run 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot2.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot3.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot4.png)
 
 d. video link
 
