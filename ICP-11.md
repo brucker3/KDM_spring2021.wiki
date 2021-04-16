@@ -15,8 +15,8 @@ re-run the CNN model with a new image data set and report back on
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
 
-
-![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-10/screenshots/ScreenShot33.png)
+importing libraries and uploading a new data set from tensor flow for the CNN model. 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot1.png)
 
 d. video link
 
