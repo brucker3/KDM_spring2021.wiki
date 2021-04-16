@@ -23,6 +23,9 @@ importing libraries and uploading a new data set from tensor flow for the CNN mo
 screenshots from the original build I kept all the  Hyperparameters for this run 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot2.png)
 
+This image dataset was also taken from tensorflow. so all the image sizes were the same at 28 x 28 
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot5.png)
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot3.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot4.png)
