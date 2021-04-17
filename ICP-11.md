@@ -6,17 +6,23 @@ b. Objectives
 
 re-run the CNN model with a new image data set and report back on 
 1 accuracy of the model
+When running the model without changing any other Hyperparameters the accuracy of the epoch started low at .76 but slowly started moving up by epoch 8 it was at .90 and went all the way as high as .92.
+
+When running the model with modified Hyperparameters I changed the epoch from 30 to 40 and num_filters from 8 to 15. this did affect the accuracy of the model somewhat. the first epoch had roughly the same accuracy. But by the end of the training, the accuracy was at .94 I don't think adding more epochs would have helped the model at this point to get even better accuracy other Hyperparameters would need to be changed. 
+
 
 2 Describe the Data set
 This is a dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a test set of 10,000 images. This dataset can be used as a drop-in replacement for MNIST. The class labels are
 
-3 Hyperparameters that you have used 
-one of the hyperparameters I changes was the epochs I changed it from 30 to 40. 
+3 Hyperparameters that you have used. 
+One of the hyperparameters I changes was the epochs I changed the epoch from 30 to 40. 
+The other Hyperparameters I changed was the num_filters from 8 to 15 
+
 
 4 Any other observation that you have made
 what I found most surprising about this ICP especially compared to the last one was. how much easier my model ran. 
 on both CPU and GPU. I assumed using image data with a CNN would have crashed the CPU but it did not. 
-Also After reading thru more TensorFlow documentation. they have a lot of really nice tools. 
+ 
 
 
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
@@ -28,12 +34,24 @@ importing libraries and uploading a new data set from tensor flow for the CNN mo
 screenshots from the original build I kept all the  Hyperparameters for this run 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot2.png)
 
-This image dataset was also taken from tensorflow. so all the image sizes were the same at 28 x 28 
+This image dataset was also taken from TensorFlow. so all the image sizes were the same at 28 x 28 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot5.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot3.png)
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot4.png)
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot5.png)
+
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot6.png)
+
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot7.png)
+
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot8.png)
+
 
 d. video link
 
