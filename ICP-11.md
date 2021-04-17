@@ -43,14 +43,18 @@ This image dataset was also taken from TensorFlow. so all the image sizes were t
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot5.png)
 
-
+adding to num_filters going from 8 to 15 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot6.png)
 
-
+running model with added epochs and num_filters
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot7.png)
 
-
+last set of epochs running for the modified model.
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot8.png)
+
+the final output array is still the same as the original build. 
+
+![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-11/screenshots/screenshot9.png)
 
 
 d. video link
