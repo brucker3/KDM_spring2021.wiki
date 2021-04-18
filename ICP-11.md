@@ -61,10 +61,12 @@ the final output array is still the same as the original build.
 
 d. video link
 
+https://youtu.be/5904p0cl2Cg
+
 
 
 e. Conclusion
 
-For my first time using a CNN model, this was a pretty interesting ICP. I also don't have a lot of experience working with image data. seeing how the model build works and runs was interesting and modifying the hyperparameters for better results gave me a better understanding. I was surprised  that I was able to get the model to run well with both CPU and GPU I originally assumed It would crash with the CPU but it did not. 
+For my first time using a CNN model, this was a pretty interesting ICP. I also don't have a lot of experience working with image data. seeing how the model build works and runs was interesting and modifying the hyperparameters for better results gave me a better understanding. I was surprised that I was able to get the model to run well with both CPU and GPU I originally assumed It would crash with the CPU but it did not. 
 
 
