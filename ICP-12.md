@@ -1,7 +1,15 @@
 a. Description of the ICP
 
+This ICP was to use time-series data to build and run an RNN or LTSM model. and then report back on the finding. and how well the model predictions are. 
+
 
 b. Objectives
+
+Find time-series data:
+the data set I found was time-series stock data (AADR) DORSEY WRIGHT ADR ETF  
+
+This will be a supervised regression problem, so compare the model prediction with actual values and report on model performance (accuracy and other evaluation parameters).     
+
 
  
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
