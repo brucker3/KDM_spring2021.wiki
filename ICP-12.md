@@ -68,6 +68,8 @@ trying other ways to read the prediction results.
 
 d. video link
 
+https://www.youtube.com/watch?v=lpmBtkzowAg
+
 e. Conclusion
 
 This ICP was prettying interesting but also very challenging. This is my first time using an RNN or LSTM model so I'm not familiar with how they work. I was able to find a good time-series dataset and I got the model to build and run without too many issues. my epoch loss scores were ranged from 1.4-2.2 so I thought that was a pretty good score. when it comes to comparing the predictions things got a bit more confusing. While I was able to output the predictions. I could not find any meaningful way to compare them to the original set to see how close they were. I tried several different ways of outputting the results but could not find an easily readable format.   
