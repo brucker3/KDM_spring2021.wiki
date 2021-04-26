@@ -39,13 +39,14 @@ output total number of characters
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot5.png)
 
 total pattern output 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot6.png)
 
 set up model 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot7.png)
 
-set up trainning data set for model 
+set up training data set for model 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screensho8.png)
 
@@ -53,6 +54,7 @@ set up trainning data set for model
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot9.png)
 
 model final prediction output
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot10.png)
 
 
