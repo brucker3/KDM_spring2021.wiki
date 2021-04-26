@@ -14,27 +14,45 @@ This will be a supervised regression problem, so compare the model prediction wi
  
 c. Design/ implementation (include screenshots with explanations) screenshot of imported files for problem set up
 
+loading in the sotck data set 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot.png)
 
+loading in all necessary libraries 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot1.png)
+
+the output of text file to make sure it was read into Colab correctly 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot2.png)
 
+building and running tokenization function 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot3.png)
+
+set up to convert chars to ints
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot4.png)
 
+output total number of characters 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot5.png)
 
+total pattern output 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot6.png)
+
+set up model 
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot7.png)
 
+set up trainning data set for model 
+
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screensho8.png)
+
 
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot9.png)
 
+model final prediction output
 ![](https://github.com/brucker3/KDM_spring2021/blob/main/ICP/ICP-12/screenshots/screenshot10.png)
 
 
